@@ -124,3 +124,10 @@ h4 {
 .coldline {
     background-color: var(--coldline);
 }
+
+/* Embedded PDF SOPs */
+.pdf-embed iframe {
+    width: 100%;
+    height: 85vh;
+    border: 0;
+}
