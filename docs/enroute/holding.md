@@ -108,3 +108,5 @@
 |     VECKI    |     N    |     I-KOA   CRS    |     12    |     R-1 MIN    |          |     30/60    |          |          |     YES    |
 |  |     N    |     174 CRS    |     12    |     R-4 DME    |          |     30/60    |          |          |     YES    |
 |     VEWES    |     E    |     ITO079    |          |     L-1 –   1.5 MIN 18 DME    |     30/200    |     30/200    |     30/200    |          |     YES    |
+
+Seb was here
